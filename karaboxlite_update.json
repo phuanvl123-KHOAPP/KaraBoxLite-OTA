@@ -2,7 +2,7 @@
   "versionCode": 7,
   "versionName": "1.4",
   "apkUrl": "https://github.com/phuanvl123-KHOAPP/KaraBoxLite-OTA/raw/refs/heads/main/KaraBoxLite_v1.4_LICENSE_OTA.apk",
-  "sha256": "bfa7416bbf109a6406f651b23c99beedab489c8679e420b1659a1064e9f71569",
+  "sha256": "a41565757604198a834fd58f3548d6fd32cc5f969adf125e403313629470e119",
   "isMandatory": false,
   "changelog": "KaraBox Lite 1.4 - khoa may theo KaraBoxLite_Keys sheet rieng + cap nhat OTA GitHub"
 }
